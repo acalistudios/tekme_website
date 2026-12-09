@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>localBeans.ai by TekMe | Private Local AI &amp; Cloud Privacy Firewall</title>
+    <link rel="icon" type="image/png" href="localbeans-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        nav .container { justify-content: space-between; }
+        .nav-links { display: flex; gap: 24px; align-items: center; }
+        .nav-links a { color: #4B2E83; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+        .nav-links a:hover { text-decoration: underline; }
+        .lb-hero { background: linear-gradient(135deg, #111623 0%, #1d2742 55%, #12382c 100%); color: #ffffff; padding: 110px 0 90px; text-align: center; }
+        .lb-hero-badge { display: inline-flex; align-items: center; gap: 10px; background: rgba(40, 199, 111, 0.16); border: 1px solid rgba(40, 199, 111, 0.45); color: #9bf2c0; padding: 6px 16px; border-radius: 99px; font-size: 0.9rem; font-weight: 600; margin-bottom: 22px; }
+        .lb-hero h1 { font-size: clamp(2.4rem, 7vw, 3.8rem); letter-spacing: -0.03em; line-height: 1.1; margin: 0 auto 18px; max-width: 780px; font-weight: 800; }
+        .lb-hero p { font-size: clamp(1.05rem, 2.5vw, 1.22rem); max-width: 720px; margin: 0 auto 34px; color: #d5e0f5; font-weight: 300; }
+        .dl-btn { display: inline-block; background: #28c76f; color: #0b1310; padding: 18px 38px; border-radius: 50px; font-size: 1.1rem; font-weight: 700; text-decoration: none; box-shadow: 0 12px 30px rgba(40, 199, 111, 0.32); transition: transform 0.15s ease; }
+        .dl-btn:hover { transform: translateY(-2px); }
+        .dl-meta { margin-top: 18px; font-size: 0.85rem; color: #9fb0cc; line-height: 1.6; }
+        .dl-meta code { background: rgba(255,255,255,0.08); padding: 2px 7px; border-radius: 6px; font-size: 0.8rem; word-break: break-all; }
+        .beta-note { max-width: 680px; margin: 22px auto 0; padding: 12px 18px; border-radius: 12px; background: rgba(255, 176, 32, 0.12); border: 1px solid rgba(255, 176, 32, 0.35); color: #ffe1a3; font-size: 0.88rem; }
+        .pricing-grid { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 32px; }
+        .price-card { flex: 1; min-width: 280px; max-width: 400px; background: #ffffff; border: 1px solid #e6e8f2; border-radius: 24px; padding: 36px 30px; text-align: left; box-shadow: 0 10px 35px rgba(0,0,0,0.04); }
+        .price-card.featured { border: 2px solid #28c76f; }
+        .price-tag { font-size: 2rem; font-weight: 800; color: #111623; margin: 8px 0 4px; }
+        .price-sub { font-size: 0.9rem; color: #666; margin-bottom: 18px; }
+        .price-card ul { padding-left: 20px; color: #444; line-height: 1.75; font-size: 0.95rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <div class="container">
+            <a href="index.html"><img src="tekMe-logo.png" alt="tekMe.AI Logo" class="logo"></a>
+            <div class="nav-links">
+                <a href="index.html">TekMe Chief of Staff</a>
+                <a href="#pricing">Pricing</a>
+                <a href="https://updates.tekme.ai/localBeans-ai-Setup.exe">Download Beta</a>
+            </div>
+        </div>
+    </nav>
+
+    <header class="lb-hero">
+        <div class="container">
+            <div class="lb-hero-badge">
+                <img src="localbeans-icon.png" alt="localBeans.ai" style="width:22px; height:22px; border-radius:5px;">
+                localBeans.ai &middot; by TekMe
+            </div>
+            <h1>Private Local AI That Never Spills Your Beans</h1>
+            <p>Run fast, token-free AI right on your Windows laptop over your own PDFs, Word, Excel, PowerPoint, and Outlook/Gmail inbox&mdash;with a built-in Reversible PII Privacy Firewall when you want to escalate hard questions to Claude, GPT, or Gemini.</p>
+            <a class="dl-btn" href="https://updates.tekme.ai/localBeans-ai-Setup.exe">Download localBeans.ai for Windows (v0.1.0 Beta)</a>
+            <div class="dl-meta">
+                Windows 10 / 11 (64-bit) &middot; 95.2 MB &middot; No Admin Rights Required &middot; Apache 2.0 &amp; MIT Open Models<br>
+                SHA-256: <code>3ba41cffb044177260fd9a98943c854daa7fa77224afcd0edfe2411e54a8dcd9</code>
+            </div>
+            <div class="beta-note">
+                <strong>Beta Release Note:</strong> While our Windows Authenticode certificate is being finalized, Windows Defender SmartScreen may display an "Unrecognized app" prompt. Click <em>More info &rarr; Run anyway</em> to install.
+            </div>
+        </div>
+    </header>
+
+    <section id="features">
+        <div class="container">
+            <h2>Built for Privacy, Speed &amp; Real Work</h2>
+            <div class="feature-grid">
+                <div class="feature">
+                    <h3>100% On-Device Files &amp; Email</h3>
+                    <p>Select local folders (PDF, Word, Excel, PowerPoint, notes) or link Windows Desktop Outlook (zero password, works offline) and read-only Gmail/IMAP. Your files never leave your computer.</p>
+                </div>
+                <div class="feature">
+                    <h3>Cloud Privacy &amp; Token Firewall</h3>
+                    <p>Handle 80&ndash;90% of daily prompts locally for $0 tokens. When escalating complex tasks to Claude, GPT, or Gemini, sensitive names, emails, and dollar amounts are scrubbed locally and restored on return.</p>
+                </div>
+                <div class="feature">
+                    <h3>Clean Licensing &amp; Guardrails</h3>
+                    <p>Powered by verified US/EU commercial-safe models (Ministral 3 Apache 2.0 &amp; Phi-4 Mini MIT), optional 2-Model Verify Mode, and a built-in 4-tier Ethical Constitution.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing" style="padding: 90px 0; background: #f9f9fb; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: clamp(2rem, 5vw, 2.6rem); font-weight: 800; margin-bottom: 12px;">Simple, Token-Free Pricing</h2>
+            <p style="color:#555; max-width:640px; margin:0 auto;">Your local folders, Office documents, and emails <strong>never leave your PC on any plan.</strong></p>
+            <div class="pricing-grid">
+                <div class="price-card featured">
+                    <div style="color:#1b8f50; font-weight:700; font-size:0.85rem; text-transform:uppercase;">3 Months Free Trial</div>
+                    <h3 style="margin:6px 0 0; font-size:1.4rem;">Community Plan</h3>
+                    <div class="price-tag">$0 <span style="font-size:1rem; font-weight:400; color:#555;">for 3 months</span></div>
+                    <div class="price-sub">Then $2/mo or $20/yr</div>
+                    <ul>
+                        <li>Unlimited token-free local AI &amp; Office/email RAG</li>
+                        <li>Reversible PII Cloud Firewall (bring your own API key)</li>
+                        <li>Includes anonymous crash reports &amp; PII-scrubbed chat ratings to improve monthly updates</li>
+                        <li>Local files &amp; emails are <strong>never</strong> uploaded</li>
+                    </ul>
+                </div>
+                <div class="price-card">
+                    <div style="color:#4B2E83; font-weight:700; font-size:0.85rem; text-transform:uppercase;">Zero Data Sharing</div>
+                    <h3 style="margin:6px 0 0; font-size:1.4rem;">Private Pro Plan</h3>
+                    <div class="price-tag">$5<span style="font-size:1rem; font-weight:400; color:#555;">/mo</span></div>
+                    <div class="price-sub">Or $49/yr</div>
+                    <ul>
+                        <li>Everything in Community + 2-Model Verify Mode</li>
+                        <li><strong>Zero chat data sharing</strong> (all telemetry off)</li>
+                        <li><strong>Air-Gapped Enterprise Mode</strong> (hard-blocks all outbound network traffic)</li>
+                        <li>OpenAI-compatible local API bridge for TekMe</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 tekMe.AI &middot; localBeans.ai. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
