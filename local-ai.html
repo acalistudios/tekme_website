@@ -21,11 +21,15 @@
         .dl-meta code { background: rgba(255,255,255,0.08); padding: 2px 7px; border-radius: 6px; font-size: 0.8rem; word-break: break-all; }
         .beta-note { max-width: 680px; margin: 22px auto 0; padding: 12px 18px; border-radius: 12px; background: rgba(255, 176, 32, 0.12); border: 1px solid rgba(255, 176, 32, 0.35); color: #ffe1a3; font-size: 0.88rem; }
         .pricing-grid { display: flex; justify-content: center; gap: 28px; flex-wrap: wrap; margin-top: 32px; }
-        .price-card { flex: 1; min-width: 280px; max-width: 400px; background: #ffffff; border: 1px solid #e6e8f2; border-radius: 24px; padding: 36px 30px; text-align: left; box-shadow: 0 10px 35px rgba(0,0,0,0.04); }
+        .price-card { flex: 1; min-width: 280px; max-width: 400px; background: #ffffff; border: 1px solid #e6e8f2; border-radius: 24px; padding: 36px 30px; text-align: left; box-shadow: 0 10px 35px rgba(0,0,0,0.04); display: flex; flex-direction: column; }
         .price-card.featured { border: 2px solid #28c76f; }
         .price-tag { font-size: 2rem; font-weight: 800; color: #111623; margin: 8px 0 4px; }
         .price-sub { font-size: 0.9rem; color: #666; margin-bottom: 18px; }
-        .price-card ul { padding-left: 20px; color: #444; line-height: 1.75; font-size: 0.95rem; }
+        .price-card ul { padding-left: 20px; color: #444; line-height: 1.75; font-size: 0.95rem; margin-bottom: 24px; }
+        .plan-cta { margin-top: auto; display: inline-block; text-align: center; padding: 13px 22px; border-radius: 50px; font-weight: 700; font-size: 0.95rem; text-decoration: none; transition: transform 0.15s ease; }
+        .plan-cta:hover { transform: translateY(-2px); }
+        .plan-cta.green { background: #28c76f; color: #0b1310; }
+        .plan-cta.purple { background: #4B2E83; color: #ffffff; }
     </style>
 </head>
 <body>
@@ -36,7 +40,7 @@
             <div class="nav-links">
                 <a href="index.html">TekMe Chief of Staff</a>
                 <a href="#pricing">Pricing</a>
-                <a href="https://github.com/acalistudios/tekme_website/releases/download/tekme-local-ai-v0.2.0/TekMe-Local-AI-Setup.exe">Download Beta</a>
+                <a href="https://github.com/acalistudios/tekme_website/releases/download/tekme-local-ai-v0.3.0/TekMe-Local-AI-Setup.exe">Download Beta</a>
             </div>
         </div>
     </nav>
@@ -49,10 +53,10 @@
             </div>
             <h1>Private Local AI &amp; Cloud Privacy Firewall</h1>
             <p>Run fast, token-free AI right on your Windows laptop over your own PDFs, Word, Excel, PowerPoint, and Outlook/Gmail inbox&mdash;powering TekMe with zero cloud leaks, plus a Reversible PII Privacy Firewall whenever you want to escalate hard questions to Claude, GPT, or Gemini.</p>
-            <a class="dl-btn" href="https://github.com/acalistudios/tekme_website/releases/download/tekme-local-ai-v0.2.0/TekMe-Local-AI-Setup.exe">Download TekMe Local AI for Windows (v0.2.0 Beta)</a>
+            <a class="dl-btn" href="https://github.com/acalistudios/tekme_website/releases/download/tekme-local-ai-v0.3.0/TekMe-Local-AI-Setup.exe">Download TekMe Local AI for Windows (v0.3.0 Beta)</a>
             <div class="dl-meta">
                 Windows 10 / 11 (64-bit) &middot; 95.2 MB &middot; No Admin Rights Required &middot; Apache 2.0 &amp; MIT Open Models<br>
-                SHA-256: <code>7191c7ce5f5188633f3da22f2bc2c126222cc2a5e6632a3f3cf6bde90859d2dd</code>
+                SHA-256: <code>3083c45f8c0382bed081e23a22aaf4add40826b560ab02dbbe7885775cab34e3</code>
             </div>
             <div class="beta-note">
                 <strong>Beta Release Note:</strong> While our Windows Authenticode certificate is being finalized, Windows Defender SmartScreen may display an "Unrecognized app" prompt. Click <em>More info &rarr; Run anyway</em> to install.
@@ -96,6 +100,7 @@
                         <li>Includes anonymous crash reports &amp; PII-scrubbed chat ratings to improve monthly updates</li>
                         <li>Local files &amp; emails are <strong>never</strong> uploaded</li>
                     </ul>
+                    <a class="plan-cta green" href="https://pay.tekme.ai" target="_blank" rel="noopener noreferrer">Upgrade / Buy Community License &rarr;</a>
                 </div>
                 <div class="price-card">
                     <div style="color:#4B2E83; font-weight:700; font-size:0.85rem; text-transform:uppercase;">Zero Data Sharing</div>
@@ -108,6 +113,7 @@
                         <li><strong>Air-Gapped Enterprise Mode</strong> (hard-blocks all outbound network traffic)</li>
                         <li>Default local AI engine for TekMe Chief of Staff</li>
                     </ul>
+                    <a class="plan-cta purple" href="https://pay.tekme.ai" target="_blank" rel="noopener noreferrer">Upgrade / Buy Private Pro License &rarr;</a>
                 </div>
             </div>
         </div>
