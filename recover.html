@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="referrer" content="no-referrer">
+    <meta name="robots" content="noindex">
+    <title>Recover Your License Key | TekMe Local AI</title>
+    <link rel="icon" type="image/png" href="tekme-local-ai-icon.png">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        nav .container { justify-content: space-between; }
+        .nav-links { display: flex; gap: 24px; align-items: center; }
+        .nav-links a { color: #4B2E83; text-decoration: none; font-weight: 600; font-size: 0.95rem; }
+        .nav-links a:hover { text-decoration: underline; }
+        .success-wrap {
+            min-height: calc(100vh - 80px);
+            background: linear-gradient(135deg, #111623 0%, #2c1e54 55%, #12382c 100%);
+            color: #ffffff;
+            padding: 80px 20px;
+            display: flex;
+            align-items: flex-start;
+            justify-content: center;
+        }
+        .success-card {
+            width: 100%;
+            max-width: 640px;
+            background: rgba(17, 22, 35, 0.94);
+            border: 1px solid rgba(40, 199, 111, 0.45);
+            border-radius: 22px;
+            padding: 40px 34px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.4);
+        }
+        .pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(40, 199, 111, 0.16);
+            border: 1px solid rgba(40, 199, 111, 0.45);
+            color: #9bf2c0;
+            padding: 5px 14px;
+            border-radius: 99px;
+            font-size: 0.85rem;
+            font-weight: 600;
+            margin-bottom: 18px;
+        }
+        .success-card h1 { margin: 0 0 10px; font-size: 2rem; letter-spacing: -0.02em; }
+        .success-card p { color: #c7d5ec; line-height: 1.6; font-size: 0.98rem; }
+        .key-box {
+            margin: 22px 0;
+            padding: 18px 20px;
+            border-radius: 14px;
+            background: #0b0e15;
+            border: 1px solid #2b3654;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+        .key-code {
+            font-family: Consolas, "Courier New", monospace;
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: #9bf2c0;
+            letter-spacing: 0.04em;
+            word-break: break-all;
+        }
+        .btn-green {
+            background: #28c76f;
+            color: #0b1310;
+            border: none;
+            border-radius: 10px;
+            padding: 11px 20px;
+            font-weight: 700;
+            font-size: 0.95rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-green:hover { filter: brightness(1.06); }
+        .btn-outline {
+            background: transparent;
+            color: #d5e0f5;
+            border: 1px solid #39466a;
+            border-radius: 10px;
+            padding: 10px 18px;
+            font-weight: 600;
+            font-size: 0.92rem;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .meta-row { font-size: 0.88rem; color: #9fb0cc; margin-top: 8px; }
+        .steps {
+            margin-top: 26px;
+            padding-top: 22px;
+            border-top: 1px solid #252e45;
+        }
+        .steps h2 { font-size: 1.05rem; margin: 0 0 10px; color: #ffffff; }
+        .steps ol { padding-left: 20px; color: #c7d5ec; line-height: 1.75; font-size: 0.94rem; }
+        .lookup-form {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+        .lookup-form input {
+            flex: 1;
+            min-width: 240px;
+            background: #0b0e15;
+            color: #ffffff;
+            border: 1px solid #324061;
+            border-radius: 10px;
+            padding: 11px 14px;
+            font-size: 0.95rem;
+        }
+        .status-msg { margin-top: 12px; font-size: 0.9rem; color: #ffd685; }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="container">
+            <a href="index.html"><img src="tekMe-logo.png" alt="tekMe.AI Logo" class="logo"></a>
+            <div class="nav-links">
+                <a href="index.html">TekMe Chief of Staff</a>
+                <a href="local-ai.html">TekMe Local AI</a>
+            </div>
+        </div>
+    </nav>
+
+
+    <main class="success-wrap">
+        <div class="success-card">
+            <div class="pill">
+                <img src="tekme-local-ai-icon.png" alt="" style="width:18px; height:18px; border-radius:4px;">
+                TekMe Local AI &middot; License Key
+            </div>
+
+            <section id="replace-panel" hidden>
+                <h1>Replace Your License Key</h1>
+                <p>You'll get a new key. The old one stops working, and every computer using it needs the new key. Your subscription stays the same.</p>
+                <button id="replace-btn" class="btn-green" type="button">Replace my key</button>
+                <div id="new-key" hidden>
+                    <div class="key-box">
+                        <span id="license-key" class="key-code"></span>
+                        <button id="copy-btn" class="btn-green" type="button">Copy License Key</button>
+                    </div>
+                    <p>In TekMe Local AI, open <strong>Safety &amp; Privacy</strong>, paste the new key and click <strong>Verify Key Online</strong>.</p>
+                </div>
+                <div id="replace-status" class="status-msg" role="status"></div>
+            </section>
+
+            <section id="recover-panel">
+                <h1>Lost Your License Key?</h1>
+                <p>Enter the email address you paid with. We'll send your key to that address, with a link to replace it if someone else is using it.</p>
+                <form class="lookup-form" id="recover-form">
+                    <input id="email" type="email" aria-label="Email address you paid with" placeholder="you@example.com" autocomplete="email" maxlength="254" required>
+                    <button id="recover-btn" class="btn-green" type="submit">Email my key</button>
+                </form>
+                <div id="recover-status" class="status-msg" role="status"></div>
+            </section>
+
+            <div class="steps">
+                <a class="btn-outline" href="local-ai.html">&larr; Back to TekMe Local AI</a>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        const API = "https://api.tekme.ai/v1/licenses";
+        const $ = (id) => document.getElementById(id);
+        const token = new URLSearchParams(location.hash.slice(1)).get("token");
+
+        async function send(path, body) {
+            try {
+                const res = await fetch(API + path, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify(body)
+                });
+                return await res.json();
+            } catch {
+                return { error: "We couldn't reach the license service. Please try again in a minute." };
+            }
+        }
+
+        if (token) {
+            history.replaceState(null, "", location.pathname); // keep the one-time link out of the browser history
+            $("replace-panel").hidden = false;
+            $("recover-panel").hidden = true;
+        }
+
+        $("replace-btn").addEventListener("click", async () => {
+            $("replace-btn").disabled = true;
+            $("replace-status").textContent = "Replacing your key...";
+            const data = await send("/replace", { token });
+            if (data.ok) {
+                $("license-key").textContent = data.license_key;
+                $("new-key").hidden = false;
+                $("replace-btn").hidden = true;
+                $("replace-status").textContent = data.email_sent ? "We've emailed you the new key too." : "Copy your new key now.";
+                return;
+            }
+            $("replace-btn").disabled = false;
+            $("replace-status").textContent = data.error || "Something went wrong. Please try again.";
+            $("recover-panel").hidden = false;
+        });
+
+        $("copy-btn").addEventListener("click", async () => {
+            await navigator.clipboard.writeText($("license-key").textContent);
+            $("copy-btn").textContent = "Copied!";
+        });
+
+        $("recover-form").addEventListener("submit", async (e) => {
+            e.preventDefault();
+            $("recover-btn").disabled = true;
+            $("recover-status").textContent = "Sending...";
+            const data = await send("/recover", { email: $("email").value });
+            $("recover-status").textContent = data.message || data.error;
+            $("recover-btn").disabled = false;
+        });
+    </script>
+</body>
+</html>
