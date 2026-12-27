@@ -30,8 +30,11 @@
         .plan-cta:hover { transform: translateY(-2px); }
         .plan-cta.green { background: #28c76f; color: #0b1310; }
         .plan-cta.purple { background: #4B2E83; color: #ffffff; }
-        .plan-cta.soon { background: #e6e8f2; color: #4a4f63; cursor: default; }
-        .plan-cta.soon:hover { transform: none; }
+        .plan-cta.outline { background: #ffffff; color: #4B2E83; box-shadow: inset 0 0 0 2px #4B2E83; }
+        .plan-buy { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
+        .plan-buy .plan-cta { margin-top: 0; flex: 1 1 130px; padding: 13px 12px; }
+        .plan-buy .wide { flex-basis: 100%; }
+        .plan-note { flex-basis: 100%; margin: 6px 0 0; color: #555; font-size: 0.88rem; }
     </style>
 </head>
 <body>
@@ -103,7 +106,13 @@
                         <li>Nothing is shared unless you turn it on: optional crash reports &amp; PII-scrubbed chat ratings help improve monthly updates</li>
                         <li>Local files &amp; emails are <strong>never</strong> uploaded</li>
                     </ul>
-                    <a class="plan-cta green" href="https://github.com/acalistudios/tekme_website/releases/download/tekme-local-ai-v0.8.5/TekMe-Local-AI-Setup.exe">Download and start free trial</a>
+                    <div class="plan-buy">
+                        <a class="plan-cta green wide" href="https://github.com/acalistudios/tekme_website/releases/download/tekme-local-ai-v0.8.5/TekMe-Local-AI-Setup.exe">Download and start free trial</a>
+                        <p class="plan-note">Finished your trial? Buy a license:</p>
+                        <a class="plan-cta outline" href="https://buy.stripe.com/5kQcMZ9GNaCk7qG1ApbQY00">Pay $2 a month</a>
+                        <a class="plan-cta outline" href="https://buy.stripe.com/eVqcMZg5b39S4eugvjbQY01">Pay $20 a year</a>
+                        <p class="plan-note">Renews automatically until you cancel.</p>
+                    </div>
                 </div>
                 <div class="price-card">
                     <div style="color:#4B2E83; font-weight:700; font-size:0.85rem; text-transform:uppercase;">Zero Data Sharing</div>
@@ -116,7 +125,11 @@
                         <li><strong>Air-Gapped Enterprise Mode</strong> (hard-blocks all outbound network traffic)</li>
                         <li>Default local AI engine for TekMe Chief of Staff</li>
                     </ul>
-                    <span class="plan-cta soon">Coming soon</span>
+                    <div class="plan-buy">
+                        <a class="plan-cta purple" href="https://buy.stripe.com/3cI9AN4mtbGo4eufrfbQY02">Pay $5 a month</a>
+                        <a class="plan-cta outline" href="https://buy.stripe.com/7sYeV7bOV6m49yO5QFbQY03">Pay $49 a year</a>
+                        <p class="plan-note">Renews automatically until you cancel.</p>
+                    </div>
                 </div>
             </div>
         </div>
